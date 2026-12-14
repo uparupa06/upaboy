@@ -1,0 +1,14 @@
+README.md
+
+log.log
+
+rom/*
+!rom/.keep
+
+bios/*
+!bios/.keep
+
+saves/*
+!saves/.keep
+
+build/*
